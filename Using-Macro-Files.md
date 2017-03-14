@@ -12,9 +12,9 @@
 - <b>Take note</b> on the 3rd line where it says "\<profile " (NOT \<profiles) and take note of what the Name= is.  This is the profile text shown to you in the LGS.
 - Look for the line that has the \<macros> tag.  This line should be about 7 lines down, but your configuration options could vary that positioning.
 - Copy the raw contents of Macro-\*.xml to your clipboard.
-- Paste to the line between \<macros> and the first <\macro name=...> tag
-- Save the profile.  Exit the profile if you wish.
+- Paste to the line right after the \<macros> line.  _Note that when LGS is restarted, this XML file is rewritten from scratch, so spacing doesn't matter, just positioning._
+- Save the profile.  Exit the editor if you wish.
 - Relaunch LGS.
 - Open up the profile you took note of above.
-- Confirm that the F13-24 keys are available.
-- Drag and Drop the F# key of your chosing to a G#-Key.
+- Confirm that the key binds are available.
+- Drag and Drop the F# key of your choosing to a G#-Key.
