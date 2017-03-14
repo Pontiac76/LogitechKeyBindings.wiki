@@ -6,7 +6,7 @@
 
 ## How to apply
 [[Observed Effects]]
-- Click Start, click Run (Or just press WIN+R), and enter **%LocalAppData%\Logitech\Logitech Gaming Software\profiles** and then hit ENTER.  This is where your profiles live.  Unfortunately, they're named REALLY badly by default, but we can fix that later, and its optional.
+- Click Start, click Run (Or just press WIN+R), and enter **%LocalAppData%\Logitech\Logitech Gaming Software\profiles** and then hit ENTER.  This is where your profiles live.  Unfortunately, they're named REALLY badly by default.  [[Human Readable Profile Files]] contains information on how to properly rename these files.
 - Shut down LGS.  Check Task Manager to make sure its down. _(Look for LCore.exe)_
 - Open up your favorite text editor.
 - Drag and Drop an XML file into that editor (Or, if XML files are associated with a text editor, just double-click the XML)
