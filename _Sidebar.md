@@ -4,9 +4,9 @@
 
 [[Terms of Use]]
 
-[[Observed Effects]]
-
 [[Terminology]]
+
+[[Observed Effects]]
 
 [[Using Macro Files]]
 
