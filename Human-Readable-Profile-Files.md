@@ -4,11 +4,10 @@ The following describes the procedure on how to convert a GUID file name to some
 - Click Start, Run (Or press WIN+R), and enter **%LocalAppData%\Logitech\Logitech Gaming Software\profiles** and then hit ENTER.  Change the view to Detailed view, then order by date modified.
 - Shut down LGS.  Check Task Manager to make sure its down. (Look for LCore.exe)
 - Open up one of the XML files, as instructed above
-- Immediately "Save As" the file to what this profile should be (See \<profile name="...">).  The file name should be for your reference, and contain valid filename characters. 
-\[[MSDN-Naming Conventions](https://msdn.microsoft.com/en-us/library/windows/desktop/aa365247(v=vs.85).aspx#naming_conventions)]
+- Immediately "Save As" the file to what this profile should be (See \<profile name="...">).  The file name should be for your reference, and contain valid filename characters.  For example, save the file as "Albion Prelude.xml". \[[MSDN-Naming Conventions](https://msdn.microsoft.com/en-us/library/windows/desktop/aa365247(v=vs.85).aspx#naming_conventions)]
 - Look for \<profile ... guid="{....}">
-- Change the {....} to what you saved the file as.  For example, <b>guid="{....}"</b> becomes <b>guid="Albion Prelude"</b>
+- Change the {....} to what you saved the file as.  For example, <b>guid="{....}"</b> becomes <b>guid="Albion Prelude"</b> not guid="Albion Prelude.xml".
 - Resave the file.
-- In your explorer window, the original XML file should be still selected.  Move this to somewhere else (Right-Click the file, Send To> C: ), send it to recycling, or delete it if you're brave enough.
+- In your explorer window, the original XML file should be still selected.  Move this to somewhere else (Right-Click the file, Send To> C: ), send it to recycling, or completely delete it if you're brave enough.
 - Relaunch LGS
 - The profile you just edited should still be present.
