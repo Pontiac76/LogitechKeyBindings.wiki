@@ -1,10 +1,10 @@
 # How to use Macro-\* files 
 ### (As of LGS version 8.88.30)
 
-##Things you need
+## Things you need
 - A Macro-*.xml file of your choice open and available to be copied from.  Location can be in a browser or file on your system, if downloaded.
 
-##How to apply
+## How to apply
 - Click Start, click Run (Or just press WIN+R), and enter **%LocalAppData%\Logitech\Logitech Gaming Software\profiles** and then hit ENTER.  This is where your profiles live.  Unfortunately, they're named REALLY badly by default, but we can fix that later, and its optional.
 - Shut down LGS.  Check Task Manager to make sure its down. _(Look for LCore.exe)_
 - Open up your favorite text editor.
