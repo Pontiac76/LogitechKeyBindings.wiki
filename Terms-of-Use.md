@@ -11,6 +11,6 @@ Single key submissions for additional key binds but must be submitted as valid X
 
 Full profile submissions are also welcome, but will be reviewed.
 
-This repository DOES NOT, and WILL NOT contain information on how to apply keys bindings using any other software other than from within the LGS package, or software created based on, and directly for this GitHub repository.
+This repository DOES NOT, and WILL NOT contain information on how to apply key bindings using any other software outside the LGS package, or software created based on this GitHub repository.
 
-Issues submitted requesting information pertaining to key binding software packages outside these two platforms will be immediately closed, locked and/or deleted with no further information provided.  The exception to this rule will be instructions on how to APPLY your F13-F24 keys to different applications that can benefit from these additional rarely-used function keys.
+Issues submitted requesting information pertaining to key binding software packages outside of these two platforms will be immediately closed, locked and/or deleted with no further information provided, except maybe to this page.  The exception to this rule will be public provided instructions on how to APPLY your F13-F24 keys to different applications that can benefit from these additional rarely-used function keys.  For example, instructions on how to apply your defined key bindings to applications like TeamSpeak, MicMute and others are valid tracker items.  These issues will be converted to Wiki style text, then closed.
