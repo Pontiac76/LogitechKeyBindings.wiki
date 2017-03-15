@@ -10,5 +10,7 @@
 
 [[Using Macro Files]]
 
+[[Submitting Macro Files]]
+
 [[Human Readable Profile Files]]
 
