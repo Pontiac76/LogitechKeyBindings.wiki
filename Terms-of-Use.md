@@ -9,7 +9,7 @@ You are of the understanding that any and all content submitted to be added and 
 
 The only claims of ownership are:
 - The files submitted to this repository are stored on GitHub servers, not directly physically accessible by this Repositories owner.  _(By "physically accessible", that is reference to physical access to the servers themselves.  I don't know anyone who can pick bits off a a platter or out of NVRAM.)_
-- This Repositories owner(s) lays claim to these files in that they are monitored for change, health, and suitability for distribution to the best of their ability.  Modification to the files to better the health and suitability for distribution.  The content and concept itself contained within each file is not claimed to be owned by this Repositories owner.
+- This Repositories owner(s) lays claim to these files in that they are monitored for change, health, and suitability for distribution to the best of their ability.  Modification to the files to better the health and suitability for distribution is to be expected.  The content and concept itself contained within each file is not claimed to be owned by this Repositories owner.
 
 Single key submissions for additional key binds must be submitted as valid XML and containing contents and headers between \<macro> and \</macro>.  Note macro as being singular, not plural
 
