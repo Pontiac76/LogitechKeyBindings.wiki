@@ -12,7 +12,9 @@ For Macro files, the file name convention to be submitted should follow the foll
 - File extension ends in XML
 
 Example filenames would be as follows:
+
 `Macro-F13toF24-Pontiac76-v1.xml`
+
 `Macro-Better Scrolling-Pontiac76.xml`
 
 ## Content Submission
